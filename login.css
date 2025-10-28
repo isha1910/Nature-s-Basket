@@ -1,0 +1,66 @@
+/* login.css */
+@import url('https://fonts.googleapis.com/css2?family=Ribeye&display=swap');
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 1.5rem;
+  color: rgb(24, 43, 68);
+}
+
+.login-container h2 span{
+  font-family: "Ribeye", serif;
+}
+
+.login-container input {
+  width: 94%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color:rgb(24, 43, 68);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-container button:hover {
+  background-color:  rgb(6, 24, 47);;
+}
+
+.login-container p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.login-container a {
+  color: rgb(24, 43, 68);
+  text-decoration: none;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nature's Basket</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Nature's Basket</div>
+        
+        <nav>
+            <div class="search-bar">
+                <input type="text" id="search" placeholder=" Search for products...">
+                <button class="search-btn">Search</button>
+            </div>
+
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">&#9776;</div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Fresh From Nature</h1>
+            <p>Organic fruits and vegetables delivered to your door.</p>
+        </section>
+
+        <section id="products" class="products"></section>
+
+        
+        <section id="cart" class="cart">
+            <h2>Your Cart</h2>
+            <ul id="cart-items"></ul>
+            <button id="checkout">Checkout</button>
+        </section>
+
+        <section class="features-section">
+            <div class="feature-flex">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-truck"></i></div>
+                    <div class="feature-title">Free Delivery</div>
+                    <div class="feature-decription">On orders above ₹1000</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <div class="feature-title">Fresh & Organic</div>
+                    <div class="feature-decription">Handpicked daily</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-repeat"></i></div>
+                    <div class="feature-title">Easy Returns</div>
+                    <div class="feature-decription">No questions asked policy</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div class="feature-title">Delivery Slots</div>
+                    <div class="feature-decription">Choose your convenient time</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ap-download">
+            <div class="ap-download-content">
+                <div class="ap-text">
+                    <h2>Download Our App</h2>
+                    <p>Shop on the go. Get exclusive app-only offers and manage your orders.</p>
+                </div>
+                <div class="ap-buttons">
+                    <a href="https://www.apple.com/in/app-store/"><img src="ap-btn1.png" alt="app-store"></a>
+                    <a href="https://play.google.com/store/games?hl=en"><img src="ap-btn2.png" alt="app-store"></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section class="footer-content">
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <a href="about-us.html">About Us</a>
+                <a href="contact-us.html">Contact Us</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-section">
+                <h3>My Account</h3>
+                <a href="login.html">Login</a>
+
+            </div>
+        </section>
+        <p class="copy-right">&copy; 2025 Nature's Basket All Rights Reserved</p>
+    </footer>
+
+    <button id="topBtn" onclick="scrollToTop()">⬆</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
